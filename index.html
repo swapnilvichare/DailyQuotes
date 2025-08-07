@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Daily Quotes</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="toggle-switch">
+    <button onclick="toggleDarkMode()">🌙 Toggle Dark Mode</button>
+  </div>
+
+  <div id="quote-box">
+    <div id="quote">"Loading..."</div>
+    <div id="author">- Please wait</div>
+    <button onclick="getNewQuote()">🔁 New Quote</button>
+    <button onclick="saveFavorite()">❤️ Save Favorite</button>
+  </div>
+
+  <div class="favorites" id="favorites">
+    <h3>Your Favorites</h3>
+    <ul id="fav-list"></ul>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
